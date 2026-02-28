@@ -1,105 +1,333 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="21" passed="21" failed="0" skipped="0">
+<testng-results ignored="0" total="63" passed="63" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-27T13:43:01 IST" name="Default suite" finished-at="2026-02-27T13:43:15 IST" duration-ms="13153">
+  <suite started-at="2026-02-28T11:16:58 IST" name="Suite" finished-at="2026-02-28T11:17:21 IST" duration-ms="23067">
     <groups>
     </groups>
-    <test started-at="2026-02-27T13:43:01 IST" name="Default test" finished-at="2026-02-27T13:43:15 IST" duration-ms="13153">
+    <test started-at="2026-02-28T11:16:58 IST" name="ChromeTest" finished-at="2026-02-28T11:17:19 IST" duration-ms="21164">
       <class name="testCase.TC_AE_01">
-        <test-method is-config="true" signature="setup()[pri:0, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:01 IST" name="setup" finished-at="2026-02-27T13:43:08 IST" duration-ms="6910" status="PASS">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:16:58 IST" name="setup" finished-at="2026-02-28T11:17:10 IST" duration-ms="11366" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="ClickaddElementLink()[pri:1, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:08 IST" name="ClickaddElementLink" finished-at="2026-02-27T13:43:09 IST" duration-ms="678" status="PASS">
+        <test-method signature="ClickaddElementLink()[pri:1, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:10 IST" name="ClickaddElementLink" finished-at="2026-02-28T11:17:11 IST" duration-ms="954" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- ClickaddElementLink -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:09 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:10 IST" duration-ms="359" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:11 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:11 IST" duration-ms="468" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:10 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:10 IST" duration-ms="260" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:11 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:12 IST" duration-ms="536" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:10 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:10 IST" duration-ms="213" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:12 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:12 IST" duration-ms="441" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:10 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:10 IST" duration-ms="214" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:12 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:12 IST" duration-ms="344" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:10 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:10 IST" duration-ms="214" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:12 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:13 IST" duration-ms="422" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:10 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:11 IST" duration-ms="218" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:13 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:13 IST" duration-ms="315" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:11 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:11 IST" duration-ms="256" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:13 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="321" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:11 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:11 IST" duration-ms="334" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="296" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:11 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:11 IST" duration-ms="230" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="304" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:11 IST" name="clickAddElementButton" finished-at="2026-02-27T13:43:12 IST" duration-ms="216" status="PASS">
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="312" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- clickAddElementButton -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:12 IST" name="deleteElement" finished-at="2026-02-27T13:43:12 IST" duration-ms="259" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:14 IST" name="deleteElement" finished-at="2026-02-28T11:17:15 IST" duration-ms="342" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:12 IST" name="deleteElement" finished-at="2026-02-27T13:43:12 IST" duration-ms="242" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:15 IST" name="deleteElement" finished-at="2026-02-28T11:17:15 IST" duration-ms="357" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:12 IST" name="deleteElement" finished-at="2026-02-27T13:43:12 IST" duration-ms="246" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:15 IST" name="deleteElement" finished-at="2026-02-28T11:17:16 IST" duration-ms="335" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:12 IST" name="deleteElement" finished-at="2026-02-27T13:43:13 IST" duration-ms="268" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:16 IST" name="deleteElement" finished-at="2026-02-28T11:17:16 IST" duration-ms="431" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:13 IST" name="deleteElement" finished-at="2026-02-27T13:43:13 IST" duration-ms="277" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:16 IST" name="deleteElement" finished-at="2026-02-28T11:17:16 IST" duration-ms="357" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:13 IST" name="deleteElement" finished-at="2026-02-27T13:43:13 IST" duration-ms="263" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:16 IST" name="deleteElement" finished-at="2026-02-28T11:17:17 IST" duration-ms="346" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:13 IST" name="deleteElement" finished-at="2026-02-27T13:43:14 IST" duration-ms="244" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:17 IST" name="deleteElement" finished-at="2026-02-28T11:17:17 IST" duration-ms="344" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:14 IST" name="deleteElement" finished-at="2026-02-27T13:43:14 IST" duration-ms="279" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:17 IST" name="deleteElement" finished-at="2026-02-28T11:17:17 IST" duration-ms="346" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:14 IST" name="deleteElement" finished-at="2026-02-27T13:43:14 IST" duration-ms="280" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:17 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="344" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:14 IST" name="deleteElement" finished-at="2026-02-27T13:43:14 IST" duration-ms="243" status="PASS">
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="417" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleteElement -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-27T13:43:14 IST" name="tearDown" finished-at="2026-02-27T13:43:15 IST" duration-ms="259" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_AE_01@5bda8e08]" started-at="2026-02-28T11:17:18 IST" name="tearDown" finished-at="2026-02-28T11:17:19 IST" duration-ms="1336" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
       </class> <!-- testCase.TC_AE_01 -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+    </test> <!-- ChromeTest -->
+    <test started-at="2026-02-28T11:16:58 IST" name="EdgeTest" finished-at="2026-02-28T11:17:21 IST" duration-ms="23027">
+      <class name="testCase.TC_AE_01">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:16:58 IST" name="setup" finished-at="2026-02-28T11:17:09 IST" duration-ms="10552" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ClickaddElementLink()[pri:1, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:09 IST" name="ClickaddElementLink" finished-at="2026-02-28T11:17:10 IST" duration-ms="1265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClickaddElementLink -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:10 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:11 IST" duration-ms="1120" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:11 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:12 IST" duration-ms="526" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:12 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:13 IST" duration-ms="965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:13 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:13 IST" duration-ms="448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:13 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="377" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="345" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:14 IST" duration-ms="379" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:14 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:15 IST" duration-ms="451" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:15 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:15 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:15 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:16 IST" duration-ms="587" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:16 IST" name="deleteElement" finished-at="2026-02-28T11:17:16 IST" duration-ms="474" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:16 IST" name="deleteElement" finished-at="2026-02-28T11:17:17 IST" duration-ms="463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:17 IST" name="deleteElement" finished-at="2026-02-28T11:17:17 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:17 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="636" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="910" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="415" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:20 IST" duration-ms="313" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:20 IST" name="deleteElement" finished-at="2026-02-28T11:17:20 IST" duration-ms="325" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:20 IST" name="deleteElement" finished-at="2026-02-28T11:17:20 IST" duration-ms="310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:20 IST" name="deleteElement" finished-at="2026-02-28T11:17:21 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_AE_01@3d34d211]" started-at="2026-02-28T11:17:21 IST" name="tearDown" finished-at="2026-02-28T11:17:21 IST" duration-ms="775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC_AE_01 -->
+    </test> <!-- EdgeTest -->
+    <test started-at="2026-02-28T11:16:58 IST" name="FirefoxTest" finished-at="2026-02-28T11:17:21 IST" duration-ms="23065">
+      <class name="testCase.TC_AE_01">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:16:58 IST" name="setup" finished-at="2026-02-28T11:17:15 IST" duration-ms="16605" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="ClickaddElementLink()[pri:1, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:15 IST" name="ClickaddElementLink" finished-at="2026-02-28T11:17:16 IST" duration-ms="889" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ClickaddElementLink -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:16 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:16 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:16 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:16 IST" duration-ms="202" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:16 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:16 IST" duration-ms="198" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:16 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="175" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:17 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="clickAddElementButton()[pri:2, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:17 IST" name="clickAddElementButton" finished-at="2026-02-28T11:17:18 IST" duration-ms="163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickAddElementButton -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:18 IST" duration-ms="181" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:18 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="149" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method signature="deleteElement()[pri:3, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="deleteElement" finished-at="2026-02-28T11:17:19 IST" duration-ms="140" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteElement -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCase.TC_AE_01@4009e306]" started-at="2026-02-28T11:17:19 IST" name="tearDown" finished-at="2026-02-28T11:17:21 IST" duration-ms="2030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCase.TC_AE_01 -->
+    </test> <!-- FirefoxTest -->
+  </suite> <!-- Suite -->
 </testng-results>
