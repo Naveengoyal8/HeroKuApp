@@ -1,26 +1,32 @@
-<?xml version = "1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 
-<Configuration status = "WARN">
+<Configuration status="WARN">
 
-<properties>
-	<property name="basePath">.logs</property>
-</properties>
+<Properties>
+    <!-- Use an absolute path so logs are written to a predictable location -->
+    <Property name="basePath">C:/Users/singh/eclipse-workspace/MMM/herokuapp/logs</Property>
+</Properties>
 
 <Appenders>
-	<Console name ="Console" target = "SYSTEM>OUT">
-		<PatternLayout pattern = "%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
-	</Console>
+    <Console name="Console" target="SYSTEM_OUT">
+        <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+    </Console>
 
-	<RollingFile name = "File" fileName = "${basePath}/>automation.log" filePattern = "${basePath}/automation-%d{yyyy-MM-hh}.log">
-		<PatternLyout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
-		<SizeBasedTriggeringPolicy size="5000" />
-	</RollingFile>	
+    <RollingFile name="File" fileName="${basePath}/automation.log" filePattern="${basePath}/automation-%d{yyyy-MM-dd}-%i.log">
+        <PatternLayout pattern="%d{HH:mm:ss.SSS} [%t] %-5level %logger{36} - %msg%n"/>
+        <Policies>
+            <SizeBasedTriggeringPolicy size="5MB"/>
+            <TimeBasedTriggeringPolicy/>
+        </Policies>
+        <DefaultRolloverStrategy max="7"/>
+    </RollingFile>
 </Appenders>
 
 <Loggers>
-	<Root level="info">		<!-- log levels All < Trace < Debug < Info < Warn < Error < Fatal < Off -->
-		<AppenderRef ref="File"/>
-	</Root>
+    <Root level="info">
+       <!--  <AppenderRef ref="Console"/>	-->
+        <AppenderRef ref="File"/>
+    </Root>
 </Loggers>
 
 </Configuration>
